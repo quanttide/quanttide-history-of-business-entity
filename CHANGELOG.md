@@ -3,6 +3,7 @@
 ## [Unreleased]
 
 ### Added
+- 归位 context 草稿：qtclass/history/vibe-coding.md（vibe-coding 课程演化溯源）
 
 - qtclass/course.md：课程框架演化——quanttide-tutorial-of-readme 的穷举清单尝试（古法编程时代掉坑）与 2026-11-12 新人一站式导航重新接上；与意图库 qtclass/curriculum.md 同实体
 
