@@ -5,6 +5,8 @@
 ### Added
 - 归位 context 草稿：qtclass/history/vibe-coding.md（vibe-coding 课程演化溯源）
 
+- qtclass/practise_ladder.md、qtclass/production-intership.md：自 profile/qtclass/course/ 迁入——实践课三级阶梯（见过/做过/做成过）、生产实习课程方案与招聘考核复用，原样平移不改写；myst.yml toc 同步补入
+
 - qtclass/course.md：课程框架演化——quanttide-tutorial-of-readme 的穷举清单尝试（古法编程时代掉坑）与 2026-11-12 新人一站式导航重新接上；与意图库 qtclass/curriculum.md 同实体
 
 ### Changed
