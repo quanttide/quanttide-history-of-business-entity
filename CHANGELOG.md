@@ -3,6 +3,7 @@
 ## [Unreleased]
 
 ### Added
+- intro/from-project-to-product.md：四业务线 Lite 公测公告——数据、课堂、云、咨询四个 lite 域名与「中央厨房」标准化单元思路（自宣传册 intro/product.md 原样迁入，随本仓 intro/ 命名改为从项目到产品）
 - 归位 context 草稿：qtclass/history/vibe-coding.md（vibe-coding 课程演化溯源）
 
 - qtclass/practise_ladder.md、qtclass/production-intership.md：自 profile/qtclass/course/ 迁入——实践课三级阶梯（见过/做过/做成过）、生产实习课程方案与招聘考核复用，原样平移不改写；myst.yml toc 同步补入

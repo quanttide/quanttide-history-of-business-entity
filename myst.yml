@@ -9,6 +9,7 @@ project:
     - title: 公司发展
       children:
         - file: intro/from-lab-to-company.md
+        - file: intro/from-project-to-product.md
     - title: 量潮课堂
       children:
         - file: qtclass/index.md
