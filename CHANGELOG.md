@@ -14,6 +14,8 @@
 
 - qtclass/qtacademy-evolution.md 重命名为 qtclass/org.md
 
+- 提前清理 `org.quanttide.com` 引用：qtclass/org.md 改为「组织中心」表述（该域即将下线）
+
 ### Removed
 
 - organization/ 迁移至组织管理历史仓（quanttide-history-of-organization-management）default/organization/，团队思考 thinking_in_sync.md 一并随迁
